@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="pulsivex-logo.png" alt="Pulsive-X Logo" width="500">
+</p>
+
 # Pulsive-X
 
 ### The heartbeat of your machine.
